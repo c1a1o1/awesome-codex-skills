@@ -1,0 +1,61 @@
+name: Submit Codex Skills
+description: Propose a verified, public entry for inclusion in this directory and https://www.freecodexskills.top.
+title: "[Submit] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! Every submission is reviewed for link health (`HTTP 200`), accuracy, and real usefulness.
+  - type: input
+    id: name
+    attributes:
+      label: Entry Name
+      placeholder: e.g., My Useful Skill / Workflow
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public Repository or Source URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "MCP & CLI Extensions"
+        - "DevOps & CI/CD"
+        - "AGENTS.md & Rules"
+        - "Refactoring & Migrations"
+        - "Testing & Debugging"
+        - "Docs & Changelogs"
+        - "Security Audits"
+        - "PR & Code Review"
+    validations:
+      required: true
+  - type: textarea
+    id: problem_solved
+    attributes:
+      label: What Problem Does It Solve?
+      placeholder: One clear sentence describing the real problem or workflow bottleneck it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install / Setup Command (optional)
+      placeholder: Exact verified command or link to official setup instructions (never guess package names).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quality Checks
+      options:
+        - label: URL is public and returns HTTP 200
+          required: true
+        - label: Any JSON config snippets are valid (zero `//` comments)
+          required: true
+        - label: Entry is original or properly attributes the upstream repository
+          required: true

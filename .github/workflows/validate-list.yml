@@ -1,0 +1,29 @@
+name: Validate Awesome List
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check README formatting and duplicate URLs
+        run: |
+          python3 - <<'EOF'
+          import re, collections
+          txt = open("README.md", encoding="utf-8").read()
+          urls = re.findall(r"\]\((https?://[^\s)]+)\)", txt)
+          assert len(urls) >= 5, f"Too few links: {len(urls)}"
+          dups = [u for u, c in collections.Counter(urls).items() if c > 2]
+          assert not dups, f"Repeated URLs (>2x): {dups}"
+          print(f"OK: {len(urls)} markdown links checked")
+          EOF
