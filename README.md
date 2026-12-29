@@ -1,5 +1,7 @@
 # Awesome Codex Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![Directory](https://img.shields.io/badge/Live%20Directory-freecodexskills.top-0f766e)](https://www.freecodexskills.top) [![Interactive Tools](https://img.shields.io/badge/Interactive%20Tools-Explore-1e293b)](https://www.freecodexskills.top/tools) [![Submit](https://img.shields.io/badge/Submit-Open%20Entry-15803d)](https://www.freecodexskills.top/submit)
+
 > OpenAI Codex CLI Skills, AGENTS.md Templates, MCP & CI Workflows — curated community mirror & submission hub for [freecodexskills.top](https://www.freecodexskills.top) (**858+** live entries).
 
 ## How to Submit
@@ -101,6 +103,14 @@ Each original compositional kit is maintained in its own dedicated MIT-licensed 
 - [Playwright MCP (Microsoft)](https://github.com/microsoft/playwright-mcp) — Lets Codex reproduce flaky browser bugs and verify UI fixes deterministically. ([guide](https://www.freecodexskills.top/tool/playwright-mcp-codex))
 - [PostHog MCP](https://github.com/PostHog/mcp) — Lets engineers inspect feature flags, funnels, and live errors without leaving their coding session. ([guide](https://www.freecodexskills.top/tool/posthog-analytics-mcp))
 - [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) — Unblocks web testing and scraping workflows without maintaining fragile local headless Chromium installs. ([guide](https://www.freecodexskills.top/tool/browserbase-mcp))
+
+## Official Companion Site & Tools
+
+- **Live Directory**: [Free Codex Skills (freecodexskills.top)](https://www.freecodexskills.top)
+- **Interactive Tools**: [https://www.freecodexskills.top/tools](https://www.freecodexskills.top/tools)
+- **Setup Guides**: [https://www.freecodexskills.top/guides](https://www.freecodexskills.top/guides)
+- **Submit via Web**: [https://www.freecodexskills.top/submit](https://www.freecodexskills.top/submit)
+- **Custom Engineering**: [Need custom workflows or integrations?](https://www.freecodexskills.top/custom-dev)
 
 ## License
 

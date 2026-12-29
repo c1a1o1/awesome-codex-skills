@@ -12,3 +12,7 @@ Thank you for helping keep this community directory accurate and useful!
 ## How to Submit
 - **Fastest (GitHub Issue Form)**: Open a new issue using the **Submit Entry** template.
 - **Pull Request**: Edit `README.md`, add one bullet in the right category (`- [Name](URL) — What problem it solves.`), and open a PR. Our automated CI checks formatting and duplicate URLs.
+
+## Companion Website
+
+Accepted entries are also published and indexed on **[Free Codex Skills](https://www.freecodexskills.top)** (submit directly at [https://www.freecodexskills.top/submit](https://www.freecodexskills.top/submit) or browse [interactive tools](https://www.freecodexskills.top/tools)).
