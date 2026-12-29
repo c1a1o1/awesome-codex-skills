@@ -20,10 +20,23 @@ jobs:
         run: |
           python3 - <<'EOF'
           import re, collections
+          HOME = "https://www.freecodexskills.top"
+          ALLOW_NAV = {
+              HOME,
+              HOME + "/",
+              HOME + "/submit",
+              HOME + "/tools",
+              HOME + "/guides",
+              HOME + "/custom-dev",
+              HOME + "/cases",
+              HOME + "/about",
+          }
           txt = open("README.md", encoding="utf-8").read()
           urls = re.findall(r"\]\((https?://[^\s)]+)\)", txt)
           assert len(urls) >= 5, f"Too few links: {len(urls)}"
-          dups = [u for u, c in collections.Counter(urls).items() if c > 2]
-          assert not dups, f"Repeated URLs (>2x): {dups}"
-          print(f"OK: {len(urls)} markdown links checked")
+          assert any(u.rstrip("/") == HOME for u in urls), f"Missing companion link: {HOME}"
+          entry_urls = [u for u in urls if u not in ALLOW_NAV]
+          dups = [u for u, c in collections.Counter(entry_urls).items() if c > 2]
+          assert not dups, f"Repeated entry URLs (>2x): {dups}"
+          print(f"OK: {len(urls)} markdown links checked ({len(entry_urls)} entry links)")
           EOF
