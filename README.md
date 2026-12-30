@@ -2,7 +2,7 @@
 
 [![Directory](https://img.shields.io/badge/Live%20Directory-freecodexskills.top-0f766e)](https://www.freecodexskills.top) [![Interactive Tools](https://img.shields.io/badge/Interactive%20Tools-Explore-1e293b)](https://www.freecodexskills.top/tools) [![Submit](https://img.shields.io/badge/Submit-Open%20Entry-15803d)](https://www.freecodexskills.top/submit)
 
-> OpenAI Codex CLI Skills, AGENTS.md Templates, MCP & CI Workflows — curated community mirror & submission hub for [freecodexskills.top](https://www.freecodexskills.top) (**866+** live entries).
+> OpenAI Codex CLI Skills, AGENTS.md Templates, MCP & CI Workflows — curated community mirror & submission hub for [freecodexskills.top](https://www.freecodexskills.top) (**868+** live entries).
 
 ## How to Submit
 
@@ -16,6 +16,7 @@ We accept community submissions via **any** of these three channels:
 Each original compositional kit is maintained in its own dedicated MIT-licensed repository:
 
 - **[c1a1o1/superpowers-graphify-codex-plus](https://github.com/c1a1o1/superpowers-graphify-codex-plus)** — Independent companion pack pairing Graphify-style dependency graphs & Superpowers TDD for Codex CLI/App + Python impact-radius CLI. ([guide](https://www.freecodexskills.top/tool/superpowers-graphify-codex-plus))
+- **[c1a1o1/graphify-codebase-memory-codex](https://github.com/c1a1o1/graphify-codebase-memory-codex)** — Independent companion pack pairing incremental SHA-256 codebase symbol memory with token-budgeted queries for Codex CLI/App. ([guide](https://www.freecodexskills.top/tool/graphify-codebase-memory-codex))
 - **[c1a1o1/codex-agents-ci-workbench](https://github.com/c1a1o1/codex-agents-ci-workbench)** — Layered `AGENTS.md`, safe `workspace-write` `config.toml`, 3 CI/PR skills, and GitHub Actions workflow.
 - **[c1a1o1/codex-security-migration-skills](https://github.com/c1a1o1/codex-security-migration-skills)** — 4 security/zero-downtime migration skills plus zero-dependency unified diff risk scanner CLI.
 - **[c1a1o1/codex-context-diet-toolkit](https://github.com/c1a1o1/codex-context-diet-toolkit)** — Ultra-terse `AGENTS.md`, CI/test log trimmer CLI, `AGENTS.md` bloat auditor, and 2 concise skills.
@@ -26,6 +27,7 @@ Each original compositional kit is maintained in its own dedicated MIT-licensed 
 ### AGENTS.md & Rules
 
 - [Superpowers + Graphify Codex Plus](https://github.com/c1a1o1/superpowers-graphify-codex-plus) — Prevents broken callers during refactors by computing blast radius before executing TDD plans in Codex. ([guide](https://www.freecodexskills.top/tool/superpowers-graphify-codex-plus))
+- [Graphify + Codebase Memory Codex](https://github.com/c1a1o1/graphify-codebase-memory-codex) — Cuts repeated full-repo scans with incremental SHA-256 symbol memory and token-budgeted queries. ([guide](https://www.freecodexskills.top/tool/graphify-codebase-memory-codex))
 - [Agentic Awesome Skills (4,000+)](https://github.com/sickn33/agentic-awesome-skills) — Provides ready-to-adapt cross-tool SKILL.md modules instead of authoring common workflows from scratch. ([guide](https://www.freecodexskills.top/tool/sickn33-agentic-awesome-skills-codex))
 - [awesome-design-md (DESIGN.md Systems)](https://github.com/VoltAgent/awesome-design-md) — Keeps Codex UI generation visually coherent across pages, tokens, and responsive breakpoints. ([guide](https://www.freecodexskills.top/tool/voltagent-awesome-design-md-codex))
 - [AGENTS.md Open Standard](https://github.com/agentsmd/agents.md) — Eliminates conflicting per-agent instruction files with a single cross-tool standard. ([guide](https://www.freecodexskills.top/tool/agentsmd-open-standard))
